@@ -1,0 +1,2 @@
+# Place collected dataset folders here (e.g. ff_track1_run1/).
+# Each dataset folder holds the ff_*.jpg labeled images from data_collection_fastlap.ipynb.

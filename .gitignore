@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Optional: large export zips (re-create with scripts/package_dataset.py)
+exports/*
+!exports/.gitkeep
+telemetry/*.csv
+telemetry/*.png

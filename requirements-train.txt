@@ -1,0 +1,8 @@
+# Install on Mac or Linux PC for off-Jetson training (Python 3.8+ recommended).
+# Mac M1: pip3 install -r requirements-train.txt
+# Linux + NVIDIA: install CUDA-enabled torch from https://pytorch.org first if needed.
+
+torch>=1.13.0
+torchvision>=0.14.0
+Pillow>=9.0.0
+numpy>=1.21.0
